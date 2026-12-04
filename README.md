@@ -31,6 +31,26 @@
 | **ScoreX** | Live cricket scoring with real-time OBS broadcast overlays | [Frontend](https://github.com/surajsharma1/scorex-frontend) · [Backend](https://github.com/surajsharma1/scorex-backend) · [Live](https://scorex-live.vercel.app) |
 | **Task Manager API** | Flask and PostgreSQL REST API with JWT authentication | [Repository](https://github.com/surajsharma1/task_manager_api) |
 
+#### Live projects
+
+| Project | Description | Live |
+| :-- | :-- | :-- |
+| **ScoreX** | Live cricket scoring and OBS overlays | [scorex-live.vercel.app](https://scorex-live.vercel.app) |
+| **Portfolio** | Full-stack developer portfolio | [suraj-sharma.vercel.app](https://suraj-sharma.vercel.app) |
+| **Fruitivo** | Organic fragrance store | [perfume-beta-snowy.vercel.app](https://perfume-beta-snowy.vercel.app) |
+| **CUP2EAT** | Edible cup brand site with cart and wholesale | [cup-2-eat-one.vercel.app](https://cup-2-eat-one.vercel.app) |
+| **Drift** | Streetwear e-commerce store | [drift-ecommerce-six.vercel.app](https://drift-ecommerce-six.vercel.app) |
+| **Movade** | Travel agency website | [travel-agency-pearl-iota.vercel.app](https://travel-agency-pearl-iota.vercel.app) |
+| **PromptEval** | AI prompt evaluation tool | [prompt-ai-deployment.vercel.app](https://prompt-ai-deployment.vercel.app) |
+| **THAR** | Scroll-driven SUV showcase | [thar-jade.vercel.app](https://thar-jade.vercel.app) |
+| **Velox** | Performance car showcase | [car-amber-theta.vercel.app](https://car-amber-theta.vercel.app) |
+| **Aerion GT** | Car landing page | [aerion-gt-master.vercel.app](https://aerion-gt-master.vercel.app) |
+| **Speactra** | Bike product page | [surge-ashy.vercel.app](https://surge-ashy.vercel.app) |
+| **NAVIS** | 3D scroll luxury cruise site | [cafe-3d-scroll-rust.vercel.app](https://cafe-3d-scroll-rust.vercel.app) |
+| **Fanta** | Soft drink product page | [fanta-swart.vercel.app](https://fanta-swart.vercel.app) |
+| **Avatar** | Film collection showcase | [avatar-two-lemon.vercel.app](https://avatar-two-lemon.vercel.app) |
+| **Spider-Man** | Movie landing page | [spiderman-ulkf.vercel.app](https://spiderman-ulkf.vercel.app) |
+
 <p align="center">
   <img src="journey.svg?v=dark2" alt="Experience at Bizfy Labs and Bizfy Solutions, education at Malwa Institute of Science and Technology" width="100%">
 </p>
